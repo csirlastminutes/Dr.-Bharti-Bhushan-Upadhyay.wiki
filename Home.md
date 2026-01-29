@@ -11,7 +11,7 @@
 
 ## Early Life
 - **Born:** 1936  
-- **Birthplace:** Garkhara Sindora Varanasi(India)  
+- **Birthplace:** Garkhara Sindhora Varanasi(India)  
 
 Dr. Upadhyay was raised with strong values of discipline, education, and social responsibility which later shaped his medical career and service-oriented life.
 
